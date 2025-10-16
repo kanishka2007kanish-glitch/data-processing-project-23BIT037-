@@ -1,0 +1,7 @@
+id,name,age,income,city
+1,John,25,50000,New York
+2,Sarah,,60000,Los Angeles
+3,Tom,30,,New York
+4,Lisa,25,50000,Chicago
+5,John,25,50000,New York
+6,Mike,40,90000,
